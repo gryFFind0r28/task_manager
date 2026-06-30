@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Task Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+<body>
+
+<header>
+
+<h2>Task Management Dashboard</h2>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+<div class="container">
+
+<div class="form">
+
+<h3>Add Task</h3>
+
+<input type="text" id="employee" placeholder="Employee Name">
+
+<input type="text" id="title" placeholder="Task Title">
+
+<select id="status">
+
+<option>Pending</option>
+
+<option>In Progress</option>
+
+<option>Completed</option>
+
+</select>
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<div class="table-section">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Employee</th>
+<th>Task</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="taskTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
